@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electricity Billing System - Dashboard</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 240px;
+            height: 100vh;
+            background: #0d6efd;
+            color: white;
+            position: fixed;
+            padding-top: 30px;
+        }
+
+        .sidebar h2 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .sidebar a {
+            display: block;
+            color: white;
+            padding: 15px 20px;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        .sidebar a:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        /* Main Content */
+        .main {
+            margin-left: 240px;
+            padding: 25px;
+        }
+
+        .header {
+            background: white;
+            padding: 15px 20px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            box-shadow: 0 0 5px #bbb;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        /* Dashboard Cards */
+        .cards {
+            display: flex;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: white;
+            flex: 1;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 8px #ccc;
+        }
+
+        .card h3 {
+            margin: 0;
+            font-size: 20px;
+            color: #333;
+        }
+
+        .card p {
+            margin-top: 15px;
+            font-size: 30px;
+            font-weight: bold;
+            color: #0d6efd;
+        }
+
+        /* Quick Links */
+        .quick-links {
+            margin-top: 30px;
+        }
+
+        .quick-links h3 {
+            margin-bottom: 15px;
+        }
+
+        .quick-links a {
+            display: inline-block;
+            background: #0d6efd;
+            color: white;
+            padding: 12px 20px;
+            margin: 5px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+
+        .quick-links a:hover {
+            background: #084dbf;
+        }
+    </style>
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>⚡ E-Billing</h2>
+
+    <a href="dashboard.html">🏠 Dashboard</a>
+    <a href="add_customer.html">➕ Add Customer</a>
+    <a href="view_records.html">📄 View Records</a>
+    <a href="reports.html">📊 Reports</a>
+    <a href="settings.html">⚙ Settings</a>
+</div>
+
+<div class="main">
+    <div class="header">
+        Welcome to Kenya Power's Electricity Billing Dashboard
+    </div>
+
+    <!-- Dashboard Cards -->
+    <div class="cards">
+        <div class="card">
+            <h3>Total Customers</h3>
+            <p>245</p>
+        </div>
+
+        <div class="card">
+            <h3>Units Billed Today</h3>
+            <p>3,420</p>
+        </div>
+
+        <div class="card">
+            <h3>Total Revenue</h3>
+            <p>Ksh 58,700</p>
+        </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="quick-links">
+        <h3>Quick Links</h3>
+
+        <a href="add_customer.html">Add Customer</a>
+        <a href="view_records.html">Manage Records</a>
+        <a href="reports.html">Generate Reports</a>
+    </div>
+
+</div>
+
+</body>
+</html>
